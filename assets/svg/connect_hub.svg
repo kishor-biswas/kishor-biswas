@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="240" viewBox="0 0 380 240" role="img" aria-labelledby="ch-title ch-desc">
+  <title id="ch-title">Collaboration Convergence Hub</title>
+  <desc id="ch-desc">Visual status hub showing Design, Frontend, and AI converging for product collaboration.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .label { font: 800 10px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; fill: #cbd5e1; }
+      .main { font: 900 15px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.5px; fill: #f8fafc; }
+      .status { font: 700 11px 'Cascadia Mono', Consolas, monospace; fill: #34d399; }
+    </style>
+  </defs>
+
+  <rect width="380" height="240" rx="20" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Orbit rings -->
+  <g transform="translate(190 96)">
+    <circle r="66" fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-dasharray="28 14">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="48" fill="none" stroke="#8b5cf6" stroke-opacity="0.28" stroke-dasharray="20 12">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="30" fill="url(#core)" opacity="0.45">
+      <animate attributeName="r" values="28;34;28" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="11" fill="#22d3ee"/>
+
+    <!-- 3 converging satellite dots -->
+    <circle cx="-66" cy="0" r="5" fill="#22d3ee"/>
+    <circle cx="66" cy="0" r="5" fill="#8b5cf6"/>
+    <circle cx="0" cy="-66" r="5" fill="#22c55e"/>
+  </g>
+
+  <text x="190" y="186" text-anchor="middle" class="main">LET'S BUILD TOGETHER</text>
+  <text x="190" y="205" text-anchor="middle" class="label">UI/UX  •  FRONTEND  •  AI</text>
+  <text x="190" y="224" text-anchor="middle" class="status">&gt; STATUS: AVAILABLE</text>
+</svg>

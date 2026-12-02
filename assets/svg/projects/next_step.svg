@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220" role="img" aria-labelledby="ns-title ns-desc">
+  <title id="ns-title">NEXT STEP — Personal Brand &amp; Portfolio Studio</title>
+  <desc id="ns-desc">Project card for NEXT STEP (ns-kishor.me), Kishor Biswas's personal design and frontend technology portfolio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="540" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#171210"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <style>
+      .idx { font: 800 11px 'Cascadia Mono', Consolas, monospace; fill: #fbbf24; letter-spacing: 2px; }
+      .title { font: 900 22px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .sub { font: 600 13px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .tag { font: 700 10px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; letter-spacing: 1px; }
+      .cta { font: 800 11px 'Segoe UI', Arial, sans-serif; fill: #fbbf24; letter-spacing: 1.5px; }
+    </style>
+  </defs>
+
+  <rect width="540" height="220" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="538" height="218" rx="17" fill="none" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <text x="26" y="38" class="idx">04 / BRAND &amp; PORTFOLIO</text>
+  <text x="26" y="72" class="title">NEXT STEP</text>
+  <text x="26" y="96" class="sub">Personal Technology Identity</text>
+  <text x="26" y="115" class="sub">&amp; Interactive Portfolio</text>
+
+  <rect x="26" y="136" width="96" height="24" rx="7" fill="#0f172a" stroke="#1e293b"/>
+  <text x="74" y="152" text-anchor="middle" class="tag">BRANDING</text>
+  <rect x="130" y="136" width="102" height="24" rx="7" fill="#0f172a" stroke="#1e293b"/>
+  <text x="181" y="152" text-anchor="middle" class="tag">PORTFOLIO</text>
+
+  <text x="26" y="192" class="cta">VISIT NS-KISHOR.ME ↗</text>
+
+  <!-- Right Mini Portfolio Orbit Emblem -->
+  <g transform="translate(332 28)">
+    <rect width="182" height="164" rx="12" fill="#0d0b14" stroke="#1e293b"/>
+    <circle cx="91" cy="72" r="44" fill="none" stroke="#f59e0b" stroke-opacity="0.28" stroke-dasharray="10 6"/>
+    <circle cx="91" cy="72" r="28" fill="none" stroke="#fb7185" stroke-opacity="0.4"/>
+    <circle cx="91" cy="72" r="14" fill="url(#accent)">
+      <animate attributeName="r" values="13;15.5;13" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="34" y="130" width="114" height="18" rx="9" fill="#171422" stroke="#f59e0b" stroke-opacity="0.35"/>
+    <text x="91" y="143" text-anchor="middle" font-family="'Cascadia Mono', Consolas, monospace" font-size="9.5" fill="#fde68a">ns-kishor.me</text>
+  </g>
+</svg>

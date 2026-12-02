@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="track" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22d3ee" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#22c55e" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="40" y1="14" x2="1160" y2="14" stroke="#1e293b" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="80" y1="14" x2="1120" y2="14" stroke="url(#track)" stroke-width="2" stroke-dasharray="140 80" stroke-linecap="round" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-440" dur="16s" repeatCount="indefinite"/>
+  </line>
+  <g transform="translate(600 14)">
+    <rect x="-7" y="-7" width="14" height="14" rx="3" transform="rotate(45)" fill="#07111f" stroke="#22d3ee" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="3" fill="#a78bfa"/>
+  </g>
+</svg>

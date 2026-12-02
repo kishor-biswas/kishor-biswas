@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="dtc-title dtc-desc">
+  <title id="dtc-title">Design to Production Frontend Workflow</title>
+  <desc id="dtc-desc">Visual diagram showing how UI/UX design tokens and layouts flow through AI-assisted prototyping into clean React and TypeScript frontend code.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#0b1024"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" opacity="0.12"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .kicker { font: 800 11px 'Segoe UI', Arial, sans-serif; letter-spacing: 3px; fill: #67e8f9; }
+      .heading { font: 900 24px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 13px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .panelTag { font: 800 10px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; fill: #67e8f9; }
+      .nodeLbl { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .nodeSub { font: 500 11px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .code { font: 500 12.5px 'Cascadia Mono', Consolas, monospace; }
+      .dim { font: 600 10px 'Cascadia Mono', Consolas, monospace; fill: #fb7185; }
+    </style>
+  </defs>
+
+  <!-- Outer container -->
+  <rect width="1200" height="430" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="428" rx="23" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.4" stroke-width="1.5"/>
+
+  <!-- Top Header Band -->
+  <text x="48" y="42" class="kicker">WORKFLOW ARCHITECTURE</text>
+  <text x="48" y="72" class="heading">FROM PIXEL TOKENS TO PRODUCTION CODE</text>
+  <text x="48" y="94" class="sub">Bridging visual hierarchy, interactive prototyping, AI acceleration, and component-driven frontend engineering.</text>
+
+  <!-- ==================== LEFT: FIGMA / UI CANVAS ==================== -->
+  <g transform="translate(48 122)">
+    <rect width="340" height="270" rx="18" fill="#060d1f" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="20" y="28" class="panelTag">01 · FIGMA / DESIGN CANVAS</text>
+    <text x="320" y="28" text-anchor="end" class="dim">24px grid</text>
+
+    <!-- Artboard selection box -->
+    <rect x="28" y="50" width="284" height="156" rx="14" fill="url(#cardGrad)" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <!-- Selection corner handles -->
+    <rect x="24" y="46" width="8" height="8" fill="#020617" stroke="#22d3ee" stroke-width="1.5"/>
+    <rect x="308" y="46" width="8" height="8" fill="#020617" stroke="#22d3ee" stroke-width="1.5"/>
+    <rect x="24" y="202" width="8" height="8" fill="#020617" stroke="#22d3ee" stroke-width="1.5"/>
+    <rect x="308" y="202" width="8" height="8" fill="#020617" stroke="#22d3ee" stroke-width="1.5"/>
+
+    <!-- UI Card inside Figma artboard -->
+    <rect x="48" y="68" width="90" height="20" rx="10" fill="#22d3ee" fill-opacity="0.18" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="93" y="82" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#67e8f9">UI SYSTEM</text>
+
+    <rect x="48" y="102" width="180" height="14" rx="5" fill="#f8fafc" opacity="0.92"/>
+    <rect x="48" y="124" width="140" height="9" rx="4.5" fill="#94a3b8" opacity="0.6"/>
+    <rect x="48" y="140" width="110" height="9" rx="4.5" fill="#64748b" opacity="0.5"/>
+
+    <!-- Animated CTA button inside artboard -->
+    <rect x="48" y="164" width="96" height="26" rx="8" fill="url(#accentGrad)">
+      <animate attributeName="opacity" values="0.88;1;0.88" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="66" y="174" width="60" height="6" rx="3" fill="#020617" opacity="0.85"/>
+
+    <!-- Token Swatch Strip at bottom -->
+    <circle cx="40" cy="238" r="9" fill="#22d3ee"/>
+    <circle cx="66" cy="238" r="9" fill="#8b5cf6"/>
+    <circle cx="92" cy="238" r="9" fill="#22c55e"/>
+    <circle cx="118" cy="238" r="9" fill="#f59e0b"/>
+    <text x="142" y="242" class="nodeSub">Tokens • Auto-Layout • Motion</text>
+  </g>
+
+  <!-- ==================== CENTER: PIPELINE ROUTES & NODES ==================== -->
+  <g>
+    <!-- Connecting Bezier Curves -->
+    <path d="M388 210 C425 210, 430 165, 468 165" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M388 257 L468 257" fill="none" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M388 304 C425 304, 430 349, 468 349" fill="none" stroke="#22c55e" stroke-opacity="0.45" stroke-width="2"/>
+
+    <path d="M688 165 C726 165, 731 210, 768 210" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M688 257 L768 257" fill="none" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M688 349 C726 349, 731 304, 768 304" fill="none" stroke="#22c55e" stroke-opacity="0.45" stroke-width="2"/>
+
+    <!-- Animated Signal Orbs -->
+    <circle r="3.5" fill="#22d3ee" filter="url(#glow)">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M388 210 C425 210, 430 165, 468 165"/>
+    </circle>
+    <circle r="3.5" fill="#a78bfa" filter="url(#glow)">
+      <animateMotion dur="5s" begin="1.2s" repeatCount="indefinite" path="M388 257 L468 257"/>
+    </circle>
+    <circle r="3.5" fill="#34d399" filter="url(#glow)">
+      <animateMotion dur="5s" begin="2.4s" repeatCount="indefinite" path="M688 257 L768 257"/>
+    </circle>
+
+    <!-- Node 1: Design Tokens -->
+    <g transform="translate(468 134)">
+      <rect width="220" height="62" rx="14" fill="#0b132b" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.7"/>
+      <circle cx="26" cy="31" r="8" fill="#22d3ee" opacity="0.9"/>
+      <text x="48" y="27" class="nodeLbl">Design Tokens</text>
+      <text x="48" y="45" class="nodeSub">Typography • Spacing • Color</text>
+    </g>
+
+    <!-- Node 2: AI Acceleration -->
+    <g transform="translate(468 226)">
+      <rect width="220" height="62" rx="14" fill="#0b132b" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.8"/>
+      <circle cx="26" cy="31" r="8" fill="#a78bfa" opacity="0.95">
+        <animate attributeName="r" values="7;9.5;7" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="48" y="27" class="nodeLbl">AI Co-Creation</text>
+      <text x="48" y="45" class="nodeSub">Copilot • Cursor • v0 • LLMs</text>
+    </g>
+
+    <!-- Node 3: Component Specs -->
+    <g transform="translate(468 318)">
+      <rect width="220" height="62" rx="14" fill="#0b132b" stroke="#22c55e" stroke-width="1.5" stroke-opacity="0.7"/>
+      <circle cx="26" cy="31" r="8" fill="#34d399" opacity="0.9"/>
+      <text x="48" y="27" class="nodeLbl">Responsive Specs</text>
+      <text x="48" y="45" class="nodeSub">A11y • Motion • State</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT: FRONTEND CODE PANEL ==================== -->
+  <g transform="translate(768 122)">
+    <rect width="384" height="270" rx="18" fill="#020617" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M1 18 A17 17 0 0 1 18 1 H366 A17 17 0 0 1 383 18 V38 H1 Z" fill="#0f172a"/>
+    <circle cx="22" cy="19" r="5" fill="#f43f5e"/>
+    <circle cx="40" cy="19" r="5" fill="#f59e0b"/>
+    <circle cx="58" cy="19" r="5" fill="#22c55e"/>
+    <text x="192" y="23" text-anchor="middle" font-family="'Cascadia Mono', Consolas, monospace" font-size="11.5" fill="#94a3b8">StudioCard.tsx</text>
+
+    <!-- Highlight active line -->
+    <rect x="14" y="136" width="356" height="22" rx="4" fill="#22d3ee" fill-opacity="0.08"/>
+
+    <!-- Code lines -->
+    <text x="22" y="68" class="code"><tspan fill="#475569">01 </tspan><tspan fill="#c084fc">export function </tspan><tspan fill="#38bdf8">StudioCard</tspan><tspan fill="#cbd5e1">() {</tspan></text>
+    <text x="22" y="92" class="code"><tspan fill="#475569">02 </tspan><tspan fill="#c084fc">  return </tspan><tspan fill="#cbd5e1">(</tspan></text>
+    <text x="22" y="116" class="code"><tspan fill="#475569">03 </tspan><tspan fill="#64748b">    &lt;</tspan><tspan fill="#34d399">Surface</tspan><tspan fill="#fbbf24"> theme</tspan><tspan fill="#cbd5e1">=</tspan><tspan fill="#a5f3fc">"studio"</tspan><tspan fill="#64748b">&gt;</tspan></text>
+    <text x="22" y="151" class="code"><tspan fill="#475569">04 </tspan><tspan fill="#64748b">      &lt;</tspan><tspan fill="#34d399">Badge</tspan><tspan fill="#fbbf24"> glow</tspan><tspan fill="#64748b">&gt;</tspan><tspan fill="#e2e8f0">UI/UX</tspan><tspan fill="#64748b">&lt;/</tspan><tspan fill="#34d399">Badge</tspan><tspan fill="#64748b">&gt;</tspan></text>
+    <text x="22" y="176" class="code"><tspan fill="#475569">05 </tspan><tspan fill="#64748b">      &lt;</tspan><tspan fill="#34d399">MotionGrid</tspan><tspan fill="#fbbf24"> responsive</tspan><tspan fill="#64748b"> /&gt;</tspan></text>
+    <text x="22" y="200" class="code"><tspan fill="#475569">06 </tspan><tspan fill="#64748b">    &lt;/</tspan><tspan fill="#34d399">Surface</tspan><tspan fill="#64748b">&gt;</tspan></text>
+    <text x="22" y="224" class="code"><tspan fill="#475569">07 </tspan><tspan fill="#cbd5e1">  );</tspan></text>
+    <text x="22" y="246" class="code"><tspan fill="#475569">08 </tspan><tspan fill="#cbd5e1">}</tspan></text>
+    <rect x="66" y="234" width="8" height="14" rx="1" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.1;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

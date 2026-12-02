@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="cap-title cap-desc">
+  <title id="cap-title">Core Capabilities Matrix</title>
+  <desc id="cap-desc">Three capability pillars for Kishor Biswas: UI/UX Design Systems, Frontend Engineering, and AI-Assisted Product Workflows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#0b1024"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#38bdf8" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .kicker { font: 800 11px 'Segoe UI', Arial, sans-serif; letter-spacing: 3.5px; fill: #67e8f9; }
+      .title { font: 900 26px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .cardTitle { font: 800 20px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .cardSub { font: 600 12.5px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .item { font: 500 14px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
+      .idx { font: 800 12px 'Cascadia Mono', Consolas, monospace; fill: #64748b; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="600" y="44" text-anchor="middle" class="kicker">CAPABILITY ARCHITECTURE</text>
+  <text x="600" y="78" text-anchor="middle" class="title">THREE DISCIPLINES · ONE UNIFIED WORKFLOW</text>
+
+  <!-- Card 1: UI/UX Design -->
+  <g transform="translate(48 112)">
+    <rect width="346" height="238" rx="18" fill="#060d1f" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.5"/>
+    <rect x="24" y="20" width="90" height="4" rx="2" fill="url(#accent1)"/>
+    <text x="318" y="34" text-anchor="end" class="idx">01</text>
+    <text x="24" y="58" class="cardTitle">UI / UX DESIGN</text>
+    <text x="24" y="80" class="cardSub">Research · Systems · Interaction</text>
+
+    <circle cx="30" cy="116" r="3.5" fill="#22d3ee"/>
+    <text x="44" y="121" class="item">User Flows &amp; Wireframing</text>
+
+    <circle cx="30" cy="148" r="3.5" fill="#22d3ee"/>
+    <text x="44" y="153" class="item">High-Fidelity Interface Design</text>
+
+    <circle cx="30" cy="180" r="3.5" fill="#22d3ee"/>
+    <text x="44" y="185" class="item">Design Systems &amp; Components</text>
+
+    <circle cx="30" cy="212" r="3.5" fill="#22d3ee"/>
+    <text x="44" y="217" class="item">Interactive Micro-Prototyping</text>
+  </g>
+
+  <!-- Card 2: Frontend Engineering -->
+  <g transform="translate(427 112)">
+    <rect width="346" height="238" rx="18" fill="#060d1f" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="24" y="20" width="90" height="4" rx="2" fill="url(#accent2)"/>
+    <text x="318" y="34" text-anchor="end" class="idx">02</text>
+    <text x="24" y="58" class="cardTitle">FRONTEND DEV</text>
+    <text x="24" y="80" class="cardSub">Languages · Frameworks · Craft</text>
+
+    <circle cx="30" cy="116" r="3.5" fill="#a78bfa"/>
+    <text x="44" y="121" class="item">HTML5, CSS3, Tailwind &amp; SCSS</text>
+
+    <circle cx="30" cy="148" r="3.5" fill="#a78bfa"/>
+    <text x="44" y="153" class="item">JavaScript (ES6+) &amp; TypeScript</text>
+
+    <circle cx="30" cy="180" r="3.5" fill="#a78bfa"/>
+    <text x="44" y="185" class="item">React, Next.js &amp; Modern UI Kits</text>
+
+    <circle cx="30" cy="212" r="3.5" fill="#a78bfa"/>
+    <text x="44" y="217" class="item">Responsive &amp; Accessible Apps</text>
+  </g>
+
+  <!-- Card 3: AI & Tooling -->
+  <g transform="translate(806 112)">
+    <rect width="346" height="238" rx="18" fill="#060d1f" stroke="#22c55e" stroke-opacity="0.4" stroke-width="1.5"/>
+    <rect x="24" y="20" width="90" height="4" rx="2" fill="url(#accent3)"/>
+    <text x="318" y="34" text-anchor="end" class="idx">03</text>
+    <text x="24" y="58" class="cardTitle">AI &amp; WORKFLOWS</text>
+    <text x="24" y="80" class="cardSub">Velocity · Automation · Precision</text>
+
+    <circle cx="30" cy="116" r="3.5" fill="#34d399"/>
+    <text x="44" y="121" class="item">AI-Assisted Design Exploration</text>
+
+    <circle cx="30" cy="148" r="3.5" fill="#34d399"/>
+    <text x="44" y="153" class="item">Copilot, Cursor &amp; v0 Workflows</text>
+
+    <circle cx="30" cy="180" r="3.5" fill="#34d399"/>
+    <text x="44" y="185" class="item">Prompt Engineering &amp; LLM UI</text>
+
+    <circle cx="30" cy="212" r="3.5" fill="#34d399"/>
+    <text x="44" y="217" class="item">Git, Vite, Vercel &amp; CI Tooling</text>
+  </g>
+</svg>
