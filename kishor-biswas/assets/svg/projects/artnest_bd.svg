@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220" role="img" aria-labelledby="ab-title ab-desc">
+  <title id="ab-title">ARTNEST BD — Handcraft Digital Marketplace</title>
+  <desc id="ab-desc">Project card for ARTNEST BD, a digital handcraft marketplace connecting artisans with online shoppers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="540" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0a191f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <style>
+      .idx { font: 800 11px 'Cascadia Mono', Consolas, monospace; fill: #34d399; letter-spacing: 2px; }
+      .title { font: 900 22px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .sub { font: 600 13px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .tag { font: 700 10px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; letter-spacing: 1px; }
+      .cta { font: 800 11px 'Segoe UI', Arial, sans-serif; fill: #34d399; letter-spacing: 1.5px; }
+    </style>
+  </defs>
+
+  <rect width="540" height="220" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="538" height="218" rx="17" fill="none" stroke="#22c55e" stroke-opacity="0.42" stroke-width="1.5"/>
+
+  <text x="26" y="38" class="idx">02 / ARTISAN MARKETPLACE</text>
+  <text x="26" y="72" class="title">ARTNEST BD</text>
+  <text x="26" y="96" class="sub">Handcrafted Goods &amp; Local</text>
+  <text x="26" y="115" class="sub">Artisan Discovery Web App</text>
+
+  <rect x="26" y="136" width="94" height="24" rx="7" fill="#0f172a" stroke="#1e293b"/>
+  <text x="73" y="152" text-anchor="middle" class="tag">PRODUCT UI</text>
+  <rect x="128" y="136" width="102" height="24" rx="7" fill="#0f172a" stroke="#1e293b"/>
+  <text x="179" y="152" text-anchor="middle" class="tag">TYPESCRIPT</text>
+
+  <text x="26" y="192" class="cta">LIVE PREVIEW ↗</text>
+
+  <!-- Right Mini Gallery Wireframe -->
+  <g transform="translate(332 28)">
+    <rect width="182" height="164" rx="12" fill="#061217" stroke="#1e293b"/>
+    <!-- Hero banner inside app -->
+    <rect x="12" y="12" width="158" height="54" rx="8" fill="#0f2326" stroke="#22c55e" stroke-opacity="0.35"/>
+    <rect x="22" y="24" width="76" height="8" rx="4" fill="#f8fafc" opacity="0.85"/>
+    <rect x="22" y="38" width="54" height="6" rx="3" fill="#34d399" opacity="0.7"/>
+    <circle cx="144" cy="39" r="14" fill="url(#accent)" opacity="0.25"/>
+    <circle cx="144" cy="39" r="7" fill="#34d399"/>
+    <!-- Cards -->
+    <rect x="12" y="76" width="48" height="76" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <rect x="18" y="84" width="36" height="36" rx="5" fill="#1e293b"/>
+    <rect x="18" y="128" width="28" height="5" rx="2.5" fill="#cbd5e1"/>
+    <rect x="67" y="76" width="48" height="76" rx="7" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.3"/>
+    <rect x="73" y="84" width="36" height="36" rx="5" fill="#1e293b"/>
+    <rect x="73" y="128" width="32" height="5" rx="2.5" fill="#34d399"/>
+    <rect x="122" y="76" width="48" height="76" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <rect x="128" y="84" width="36" height="36" rx="5" fill="#1e293b"/>
+    <rect x="128" y="128" width="24" height="5" rx="2.5" fill="#cbd5e1"/>
+  </g>
+</svg>

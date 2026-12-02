@@ -1,0 +1,12 @@
+{
+  "name": "kishor-biswas-profile",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Quality verification scripts for the kishor-biswas GitHub profile repository.",
+  "scripts": {
+    "check": "node scripts/verify-profile.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
